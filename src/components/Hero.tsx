@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Towers } from "./Towers";
 
 const stats = [
   { value: "$1M – $10M", label: "Deal size" },
@@ -24,14 +24,16 @@ export function Hero() {
         }}
       />
 
-      <div className="container relative pt-[calc(var(--header-h)+2.5rem)] pb-0 md:pt-[calc(var(--header-h)+4.5rem)]">
-        <div className="grid items-end gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
-          <div className="pb-10 md:pb-14">
-            <p className="eyebrow mb-5 animate-fade-up">Baim Investment Group</p>
-            <h1 className="display mb-6 max-w-[11ch] text-[clamp(2.6rem,7vw,4.75rem)] text-white animate-fade-up-d1">
+      <div className="container relative pt-[calc(var(--header-h)+1.75rem)] pb-0 md:pt-[calc(var(--header-h)+4rem)]">
+        <div className="grid items-end gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
+          <div className="relative z-10 pb-6 md:pb-14">
+            <p className="eyebrow mb-4 animate-fade-up md:mb-5">
+              Baim Investment Group
+            </p>
+            <h1 className="display mb-5 max-w-[16ch] text-[clamp(2.35rem,8vw,4.75rem)] text-white animate-fade-up-d1 md:mb-6 md:max-w-[11ch]">
               We acquire value-add commercial real estate
             </h1>
-            <p className="mb-9 max-w-[36rem] text-[1.05rem] leading-relaxed text-white/72 animate-fade-up-d2">
+            <p className="mb-7 max-w-[34rem] text-[1rem] leading-relaxed text-white/72 animate-fade-up-d2 md:mb-9 md:text-[1.05rem]">
               Retail, industrial and flex properties with room to grow. We work
               with brokers and directly with owners, move quickly, and close
               with certainty.
@@ -46,28 +48,22 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[460px] lg:max-w-none lg:justify-self-end">
-            <Image
-              src="/towers.png"
-              alt=""
-              width={780}
-              height={870}
-              priority
-              className="hero-towers mx-auto h-auto w-full max-w-[280px] object-contain object-bottom drop-shadow-[0_30px_60px_rgba(0,0,0,0.45)] animate-fade-rise sm:max-w-[360px] lg:max-w-[520px]"
-            />
+          {/* Compact skyline under CTAs on mobile; full graphic on desktop */}
+          <div className="relative z-10 mx-auto -mt-2 w-full max-w-[170px] sm:max-w-[230px] lg:mt-0 lg:max-w-none lg:justify-self-end">
+            <Towers className="hero-towers mx-auto h-auto w-full max-w-[480px] animate-fade-rise drop-shadow-[0_20px_40px_rgba(0,0,0,0.35)]" />
           </div>
         </div>
 
-        <div className="mt-4 grid border-t border-white/10 sm:grid-cols-3">
+        <div className="relative z-10 mt-4 grid border-t border-white/10 sm:grid-cols-3">
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="border-b border-white/10 px-0 py-7 last:border-b-0 sm:border-b-0 sm:border-r sm:px-6 sm:py-8 last:sm:border-r-0 first:sm:pl-0 last:sm:pr-0"
+              className="border-b border-white/10 px-0 py-5 last:border-b-0 sm:border-b-0 sm:border-r sm:px-6 sm:py-8 last:sm:border-r-0 first:sm:pl-0 last:sm:pr-0"
             >
-              <p className="display text-[clamp(1.45rem,3vw,1.85rem)] text-[var(--gold-bright)]">
+              <p className="display text-[clamp(1.35rem,3.4vw,1.85rem)] text-[var(--gold-bright)]">
                 {stat.value}
               </p>
-              <p className="mt-2 text-sm text-white/55">{stat.label}</p>
+              <p className="mt-1.5 text-sm text-white/55">{stat.label}</p>
             </div>
           ))}
         </div>

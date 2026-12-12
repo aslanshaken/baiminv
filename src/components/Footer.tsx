@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { Logo } from "./Logo";
 
 const explore = [
   { href: "#buy-box", label: "Buy Box" },
@@ -11,16 +11,10 @@ const explore = [
 export function Footer() {
   return (
     <footer className="bg-[var(--ink)] text-white">
-      <div className="container py-14 md:py-16">
+      <div className="container py-12 md:py-16">
         <div className="grid gap-10 md:grid-cols-[1.2fr_1fr_1fr] md:gap-8">
           <div>
-            <Image
-              src="/logo.png"
-              alt="Baim Investment Group"
-              width={220}
-              height={48}
-              className="h-12 w-auto"
-            />
+            <Logo />
           </div>
 
           <div>

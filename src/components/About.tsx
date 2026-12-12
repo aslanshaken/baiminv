@@ -9,7 +9,7 @@ export function About() {
             <p className="eyebrow mb-4">Who we are</p>
             <h2
               id="about-heading"
-              className="display max-w-[14ch] text-[clamp(2rem,4.5vw,3.25rem)] text-[var(--text)]"
+              className="display max-w-[18ch] text-[clamp(1.85rem,4.5vw,3.25rem)] text-[var(--text)] md:max-w-[14ch]"
             >
               A hands-on buyer for properties others pass on
             </h2>

@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Logo } from "./Logo";
 
 const links = [
   { href: "/#buy-box", label: "Buy Box" },
@@ -45,20 +45,13 @@ export function Header() {
             : "border-b border-transparent bg-transparent"
         }`}
       >
-        <div className="container flex h-[72px] items-center justify-between gap-4">
+        <div className="container flex h-[64px] items-center justify-between gap-3 md:h-[72px]">
           <Link
             href="/"
-            className="relative z-10 shrink-0"
+            className="relative z-10 min-w-0 shrink"
             aria-label="Baim Investment Group home"
           >
-            <Image
-              src="/logo.png"
-              alt="Baim Investment Group"
-              width={220}
-              height={48}
-              priority
-              className="h-10 w-auto md:h-11"
-            />
+            <Logo />
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
@@ -78,7 +71,7 @@ export function Header() {
 
           <button
             type="button"
-            className="relative z-10 inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-white/15 text-white lg:hidden"
+            className="relative z-10 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[4px] border border-white/15 text-white lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -108,7 +101,7 @@ export function Header() {
 
       <div
         id="mobile-nav"
-        className={`nav-panel fixed inset-x-0 top-[72px] z-40 h-[calc(100dvh-72px)] bg-[rgba(10,10,11,0.98)] backdrop-blur-xl transition-transform duration-300 lg:hidden ${
+        className={`nav-panel fixed inset-x-0 top-[64px] z-40 h-[calc(100dvh-64px)] bg-[rgba(10,10,11,0.98)] backdrop-blur-xl transition-transform duration-300 md:top-[72px] md:h-[calc(100dvh-72px)] lg:hidden ${
           open ? "translate-x-0" : "pointer-events-none translate-x-full"
         }`}
       >

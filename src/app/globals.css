@@ -18,8 +18,14 @@
   --line-dark: rgba(255, 255, 255, 0.1);
   --white: #ffffff;
   --radius: 4px;
-  --header-h: 72px;
+  --header-h: 64px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 72px;
+  }
 }
 
 @theme inline {
@@ -80,7 +86,7 @@ textarea {
 }
 
 .container {
-  width: min(1120px, calc(100% - 2.5rem));
+  width: min(1120px, calc(100% - 2rem));
   margin-inline: auto;
 }
 
@@ -210,6 +216,7 @@ textarea {
 
 .animate-fade-up {
   animation: fadeUp 0.9s var(--ease) both;
+  color: inherit;
 }
 
 .animate-fade-up-d1 {
@@ -226,6 +233,19 @@ textarea {
 
 .animate-fade-rise {
   animation: fadeRise 1.2s var(--ease) 0.2s both;
+}
+
+/* Keep critical hero content readable even if animation stalls */
+@media (max-width: 1023px) {
+  .animate-fade-up,
+  .animate-fade-up-d1,
+  .animate-fade-up-d2,
+  .animate-fade-up-d3,
+  .animate-fade-rise {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .field {

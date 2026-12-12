@@ -123,27 +123,27 @@ export function BuyBox() {
       className="scroll-mt-[88px] bg-[var(--stone)]"
       aria-labelledby="buybox-heading"
     >
-      <div className="container py-16 md:py-24">
+      <div className="container py-14 md:py-24">
         <Reveal className="max-w-[40rem]">
           <p className="eyebrow mb-4">Preferred buy box</p>
           <h2
             id="buybox-heading"
-            className="display text-[clamp(2rem,4.5vw,3.25rem)] text-[var(--text)]"
+            className="display text-[clamp(1.85rem,4.5vw,3.25rem)] text-[var(--text)]"
           >
             What we are looking for
           </h2>
-          <p className="mt-4 text-[var(--text-muted)]">
+          <p className="mt-4 text-[0.98rem] text-[var(--text-muted)] md:text-base">
             If your property fits most of these, send it over. We are flexible when
             the upside is there.
           </p>
         </Reveal>
 
-        <div className="mt-10 grid gap-4 md:mt-12 md:grid-cols-2">
+        <div className="mt-8 grid gap-3 md:mt-12 md:grid-cols-2 md:gap-4">
           {criteria.map((item, index) => (
             <Reveal
               key={item.title}
               delay={(Math.min(index + 1, 3) as 1 | 2 | 3) || undefined}
-              className="border border-[var(--line)] bg-[var(--paper)] p-6 md:p-8"
+              className="border border-[var(--line)] bg-[var(--paper)] p-5 md:p-8"
             >
               <div className="mb-5 text-[var(--gold)]">{item.icon}</div>
               <h3 className="display mb-4 text-[1.55rem] text-[var(--text)]">
@@ -156,8 +156,8 @@ export function BuyBox() {
           ))}
         </div>
 
-        <Reveal className="mt-4 border border-[var(--line)] bg-[var(--paper)] p-6 md:p-8">
-          <div className="mb-5 text-[var(--gold)]">
+        <Reveal className="mt-3 border border-[var(--line)] bg-[var(--paper)] p-5 md:mt-4 md:p-8">
+          <div className="mb-4 text-[var(--gold)] md:mb-5">
             <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" aria-hidden>
               <path
                 d="M4 20V8.5L8 5h8l4 3.5V20H4Z"
@@ -168,10 +168,10 @@ export function BuyBox() {
               <path d="M9 20v-5h6v5M8 10h2M14 10h2" stroke="currentColor" strokeWidth="1.5" />
             </svg>
           </div>
-          <h3 className="display mb-4 text-[1.55rem] text-[var(--text)]">
+          <h3 className="display mb-4 text-[1.4rem] text-[var(--text)] md:text-[1.55rem]">
             Building features
           </h3>
-          <ul className="grid gap-3 text-[0.98rem] text-[var(--text-muted)] md:grid-cols-3 md:gap-6">
+          <ul className="grid gap-3 text-[0.95rem] text-[var(--text-muted)] md:grid-cols-3 md:gap-6 md:text-[0.98rem]">
             <li>One dock per 10,000 SF; dock and drive-in access</li>
             <li>
               16 ft+ clear height (under 20 ft manufacturing, over 20 ft warehousing)

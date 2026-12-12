@@ -51,7 +51,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={onSubmit}
-      className="rounded-[6px] bg-[var(--stone)] p-5 md:p-8"
+      className="rounded-[6px] bg-[var(--stone)] p-4 sm:p-5 md:p-8"
       noValidate
     >
       <div className="grid gap-4 md:grid-cols-2">

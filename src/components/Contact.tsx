@@ -31,22 +31,22 @@ export function Contact() {
       className="scroll-mt-[88px] bg-[var(--paper)]"
       aria-labelledby="contact-heading"
     >
-      <div className="container py-16 md:py-24">
-        <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <div className="container py-14 md:py-24">
+        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <Reveal>
             <p className="eyebrow mb-4">Contact us</p>
             <h2
               id="contact-heading"
-              className="display text-[clamp(2rem,4.5vw,3.25rem)] text-[var(--text)]"
+              className="display text-[clamp(1.85rem,4.5vw,3.25rem)] text-[var(--text)]"
             >
               Tell us about your property
             </h2>
-            <p className="mt-4 text-[var(--text-muted)]">
+            <p className="mt-4 text-[0.98rem] text-[var(--text-muted)] md:text-base">
               Share the basics and we will follow up, usually within one business
               day.
             </p>
 
-            <dl className="mt-10 space-y-6">
+            <dl className="mt-8 space-y-5 md:mt-10 md:space-y-6">
               {details.map((item) => (
                 <div key={item.label}>
                   <dt className="text-xs font-medium uppercase tracking-[0.14em] text-[var(--gold)]">
