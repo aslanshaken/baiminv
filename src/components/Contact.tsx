@@ -2,7 +2,6 @@ import { Reveal } from "./Reveal";
 import { ContactForm } from "./ContactForm";
 
 const details = [
-  { label: "Managing Partner", value: "Serik Baimoldayev" },
   {
     label: "Direct",
     value: "(202) 455-8765",
